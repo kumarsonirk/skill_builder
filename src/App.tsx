@@ -1,13 +1,15 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import HomePage from './pages/HomePage'
 import RegistrationPage from './pages/RegistrationPage'
+import ScrollToTop from './components/ScrollToTop'
 
 export default function App() {
   return (
     <BrowserRouter>
+      <ScrollToTop />
       <Routes>
-        <Route path="/"          element={<HomePage />} />
-        <Route path="/register"  element={<RegistrationPage />} />
+        <Route path="/"         element={<HomePage />} />
+        <Route path="/register" element={<RegistrationPage />} />
       </Routes>
     </BrowserRouter>
   )
